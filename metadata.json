@@ -1,0 +1,6 @@
+{
+  "name": "Wensoon Wallet",
+  "description": "ระบบจัดการรายรับรายจ่ายแบบรายเดือน พร้อมระบบวิเคราะห์สถิติและการออม ซิงค์ข้อมูลกับ Firebase หรือใช้งานผ่านบัญชีทดลองโดยไม่ต้องล็อกอิน ออกแบบมาสำหรับการใช้งานบนมือถืออย่างสมบูรณ์แบบ",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

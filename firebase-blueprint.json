@@ -1,0 +1,58 @@
+{
+  "entities": {
+    "Transaction": {
+      "title": "Transaction",
+      "description": "An income or expense transaction record",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique identifier of the transaction"
+        },
+        "userId": {
+          "type": "string",
+          "description": "Firebase Auth UID of the owner"
+        },
+        "type": {
+          "type": "string",
+          "enum": ["income", "expense"],
+          "description": "The type of transaction"
+        },
+        "amount": {
+          "type": "number",
+          "description": "The amount in THB"
+        },
+        "category": {
+          "type": "string",
+          "description": "The category of the transaction"
+        },
+        "date": {
+          "type": "string",
+          "format": "date",
+          "description": "The transaction date (YYYY-MM-DD)"
+        },
+        "note": {
+          "type": "string",
+          "description": "Optional notes or description"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server creation timestamp"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server update timestamp"
+        }
+      },
+      "required": ["userId", "type", "amount", "category", "date", "createdAt", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "transactions/{transactionId}": {
+      "schema": "Transaction",
+      "description": "Collection of transactions for all users"
+    }
+  }
+}
